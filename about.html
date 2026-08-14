@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About Us | Ram Kailash Tours & Travels</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f5f7fa;
+            color: #222;
+        }
+
+        /* NAVBAR */
+
+        nav {
+            background: #101827;
+            padding: 18px 7%;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            color: #fbbf24;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 22px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+        }
+
+        nav ul li a:hover {
+            color: #fbbf24;
+        }
+
+        /* HERO */
+
+        .hero {
+            min-height: 380px;
+
+            background:
+            linear-gradient(
+                rgba(0,0,0,.65),
+                rgba(0,0,0,.65)
+            ),
+            url("https://images.unsplash.com/photo-1526772662000-3f88f10405ff?auto=format&fit=crop&w=1600&q=80");
+
+            background-size: cover;
+            background-position: center;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            text-align: center;
+            color: white;
+            padding: 30px;
+        }
+
+        .hero h1 {
+            font-size: 52px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 19px;
+        }
+
+        /* ABOUT */
+
+        .about {
+            padding: 80px 7%;
+        }
+
+        .about-container {
+            max-width: 1100px;
+            margin: auto;
+
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+
+            gap: 50px;
+            align-items: center;
+        }
+
+        .about-image img {
+            width: 100%;
+            border-radius: 18px;
+            box-shadow: 0 12px 30px rgba(0,0,0,.12);
+        }
+
+        .about-content h2 {
+            font-size: 38px;
+            margin-bottom: 20px;
+            color: #111827;
+        }
+
+        .about-content p {
+            color: #555;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+
+        /* FEATURES */
+
+        .features {
+            background: #111827;
+            color: white;
+
+            padding: 70px 7%;
+            text-align: center;
+        }
+
+        .features h2 {
+            font-size: 36px;
+            margin-bottom: 40px;
+        }
+
+        .feature-grid {
+            max-width: 1100px;
+            margin: auto;
+
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .feature {
+            background: #1c2638;
+            padding: 30px;
+            border-radius: 15px;
+        }
+
+        .feature-icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .feature h3 {
+            color: #fbbf24;
+            margin-bottom: 10px;
+        }
+
+        .feature p {
+            color: #ddd;
+            line-height: 1.6;
+        }
+
+        /* MISSION */
+
+        .mission {
+            padding: 75px 7%;
+            text-align: center;
+        }
+
+        .mission h2 {
+            font-size: 36px;
+            margin-bottom: 18px;
+        }
+
+        .mission p {
+            max-width: 850px;
+            margin: auto;
+
+            color: #555;
+            line-height: 1.8;
+            font-size: 17px;
+        }
+
+        /* CTA */
+
+        .cta {
+            background: #fbbf24;
+            padding: 55px 20px;
+            text-align: center;
+        }
+
+        .cta h2 {
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+
+        .cta p {
+            margin-bottom: 25px;
+        }
+
+        .cta a {
+            display: inline-block;
+
+            background: #111827;
+            color: white;
+
+            padding: 14px 30px;
+            border-radius: 8px;
+
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #080d18;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        footer p {
+            color: #aaa;
+        }
+
+        /* MOBILE */
+
+        @media(max-width: 750px) {
+
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            .about-container {
+                grid-template-columns: 1fr;
+            }
+
+            .feature-grid {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+
+<!-- NAVBAR -->
+
+<nav>
+
+    <div class="logo">
+        Ram Kailash Tours & Travels
+    </div>
+
+    <ul>
+
+        <li><a href="index.html">Home</a></li>
+
+        <li><a href="about.html">About</a></li>
+
+        <li><a href="services.html">Services</a></li>
+
+        <li><a href="packages.html">Packages</a></li>
+
+        <li><a href="reviews.html">Reviews</a></li>
+
+        <li><a href="contact.html">Contact</a></li>
+
+    </ul>
+
+</nav>
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <div>
+
+        <h1>
+            About Ram Kailash
+        </h1>
+
+        <p>
+            Your trusted partner for comfortable and memorable journeys
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section class="about">
+
+    <div class="about-container">
+
+        <div class="about-image">
+
+            <img
+            src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1000&q=80"
+            alt="Travel Service">
+
+        </div>
+
+
+        <div class="about-content">
+
+            <h2>
+                Who We Are
+            </h2>
+
+            <p>
+                Ram Kailash Tours & Travels is a travel service
+                focused on providing comfortable, reliable and
+                convenient transportation for individuals,
+                families and groups.
+            </p>
+
+            <p>
+                From local sightseeing to long-distance journeys,
+                our goal is to make every trip smooth, safe and
+                enjoyable.
+            </p>
+
+            <p>
+                We believe that good travel service is not only
+                about reaching a destination. It is about creating
+                a comfortable and memorable journey along the way.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- WHY CHOOSE US -->
+
+<section class="features">
+
+    <h2>
+        Why Choose Us?
+    </h2>
+
+
+    <div class="feature-grid">
+
+
+        <div class="feature">
+
+            <div class="feature-icon">
+                🚗
+            </div>
+
+            <h3>
+                Comfortable Vehicles
+            </h3>
+
+            <p>
+                Clean and comfortable vehicles
+                for a pleasant travel experience.
+            </p>
+
+        </div>
+
+
+        <div class="feature">
+
+            <div class="feature-icon">
+                🕐
+            </div>
+
+            <h3>
+                Punctual Service
+            </h3>
+
+            <p>
+                We value your time and focus
+                on timely pickup and travel.
+            </p>
+
+        </div>
+
+
+        <div class="feature">
+
+            <div class="feature-icon">
+                🤝
+            </div>
+
+            <h3>
+                Trusted Support
+            </h3>
+
+            <p>
+                Friendly and helpful support
+                throughout your journey.
+            </p>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- MISSION -->
+
+<section class="mission">
+
+    <h2>
+        Our Mission
+    </h2>
+
+    <p>
+        Our mission is to provide dependable travel services
+        while making every customer feel comfortable and valued.
+        Whether you are travelling for business, family holidays,
+        sightseeing or special occasions, Ram Kailash Tours &
+        Travels aims to make your journey easier and more enjoyable.
+    </p>
+
+</section>
+
+
+<!-- CTA -->
+
+<section class="cta">
+
+    <h2>
+        Ready For Your Next Journey?
+    </h2>
+
+    <p>
+        Let Ram Kailash Tours & Travels help you plan your trip.
+    </p>
+
+    <a href="contact.html">
+        Contact Us
+    </a>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>
+        © 2026 Ram Kailash Tours & Travels. All Rights Reserved.
+    </p>
+
+</footer>
+
+
+</body>
+</html>

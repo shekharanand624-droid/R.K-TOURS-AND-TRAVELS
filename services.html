@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Services | Ram Kailash Tours & Travels</title>
+
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+
+        body {
+            background: #f5f7fa;
+            color: #222;
+        }
+
+
+        /* NAVBAR */
+
+        nav {
+            background: #101827;
+
+            padding: 18px 7%;
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+            position: sticky;
+
+            top: 0;
+
+            z-index: 1000;
+        }
+
+
+        .logo {
+            color: #fbbf24;
+
+            font-size: 24px;
+
+            font-weight: bold;
+        }
+
+
+        nav ul {
+            display: flex;
+
+            list-style: none;
+
+            gap: 22px;
+        }
+
+
+        nav ul li a {
+            color: white;
+
+            text-decoration: none;
+
+            font-size: 15px;
+        }
+
+
+        nav ul li a:hover {
+            color: #fbbf24;
+        }
+
+
+        /* HERO */
+
+        .hero {
+
+            min-height: 380px;
+
+            background:
+            linear-gradient(
+                rgba(0,0,0,.65),
+                rgba(0,0,0,.65)
+            ),
+            url("https://images.unsplash.com/photo-1530789253388-582c481c54b0?auto=format&fit=crop&w=1600&q=80");
+
+            background-size: cover;
+
+            background-position: center;
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            text-align: center;
+
+            color: white;
+
+            padding: 30px;
+        }
+
+
+        .hero h1 {
+            font-size: 52px;
+
+            margin-bottom: 15px;
+        }
+
+
+        .hero p {
+            font-size: 19px;
+        }
+
+
+        /* SERVICES */
+
+        .services {
+            padding: 80px 7%;
+        }
+
+
+        .section-title {
+
+            text-align: center;
+
+            margin-bottom: 50px;
+        }
+
+
+        .section-title h2 {
+
+            font-size: 40px;
+
+            color: #111827;
+
+            margin-bottom: 12px;
+        }
+
+
+        .section-title p {
+
+            color: #666;
+
+            font-size: 17px;
+        }
+
+
+        .service-grid {
+
+            max-width: 1150px;
+
+            margin: auto;
+
+            display: grid;
+
+            grid-template-columns:
+            repeat(3, 1fr);
+
+            gap: 28px;
+        }
+
+
+        .service-card {
+
+            background: white;
+
+            padding: 35px;
+
+            border-radius: 18px;
+
+            text-align: center;
+
+            box-shadow:
+            0 6px 22px rgba(0,0,0,.07);
+
+            transition: .3s;
+        }
+
+
+        .service-card:hover {
+
+            transform: translateY(-8px);
+
+            box-shadow:
+            0 15px 35px rgba(0,0,0,.12);
+        }
+
+
+        .icon {
+
+            width: 75px;
+
+            height: 75px;
+
+            margin: 0 auto 20px;
+
+            background: #111827;
+
+            color: #fbbf24;
+
+            border-radius: 50%;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            font-size: 34px;
+        }
+
+
+        .service-card h3 {
+
+            font-size: 21px;
+
+            margin-bottom: 12px;
+
+            color: #111827;
+        }
+
+
+        .service-card p {
+
+            color: #666;
+
+            line-height: 1.7;
+
+            font-size: 15px;
+        }
+
+
+        /* SPECIAL SECTION */
+
+        .special {
+
+            background: #111827;
+
+            color: white;
+
+            padding: 75px 7%;
+
+            text-align: center;
+        }
+
+
+        .special h2 {
+
+            font-size: 36px;
+
+            margin-bottom: 15px;
+        }
+
+
+        .special p {
+
+            color: #ccc;
+
+            max-width: 800px;
+
+            margin: auto;
+
+            line-height: 1.8;
+        }
+
+
+        /* CTA */
+
+        .cta {
+
+            padding: 65px 20px;
+
+            text-align: center;
+
+            background: #fbbf24;
+        }
+
+
+        .cta h2 {
+
+            font-size: 34px;
+
+            margin-bottom: 15px;
+        }
+
+
+        .cta p {
+
+            margin-bottom: 25px;
+        }
+
+
+        .cta a {
+
+            display: inline-block;
+
+            background: #111827;
+
+            color: white;
+
+            padding: 14px 30px;
+
+            border-radius: 8px;
+
+            text-decoration: none;
+
+            font-weight: bold;
+        }
+
+
+        /* FOOTER */
+
+        footer {
+
+            background: #080d18;
+
+            color: white;
+
+            text-align: center;
+
+            padding: 25px;
+        }
+
+
+        footer p {
+
+            color: #aaa;
+
+            font-size: 14px;
+        }
+
+
+        /* MOBILE */
+
+        @media(max-width: 850px) {
+
+            nav {
+
+                flex-direction: column;
+
+                gap: 15px;
+            }
+
+
+            nav ul {
+
+                flex-wrap: wrap;
+
+                justify-content: center;
+
+                gap: 12px;
+            }
+
+
+            .hero h1 {
+
+                font-size: 36px;
+            }
+
+
+            .service-grid {
+
+                grid-template-columns:
+                repeat(2, 1fr);
+            }
+
+        }
+
+
+        @media(max-width: 600px) {
+
+            .service-grid {
+
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- NAVBAR -->
+
+<nav>
+
+    <div class="logo">
+        Ram Kailash Tours & Travels
+    </div>
+
+
+    <ul>
+
+        <li>
+            <a href="index.html">
+                Home
+            </a>
+        </li>
+
+
+        <li>
+            <a href="about.html">
+                About
+            </a>
+        </li>
+
+
+        <li>
+            <a href="services.html">
+                Services
+            </a>
+        </li>
+
+
+        <li>
+            <a href="packages.html">
+                Packages
+            </a>
+        </li>
+
+
+        <li>
+            <a href="reviews.html">
+                Reviews
+            </a>
+        </li>
+
+
+        <li>
+            <a href="contact.html">
+                Contact
+            </a>
+        </li>
+
+    </ul>
+
+</nav>
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <div>
+
+        <h1>
+            Our Services
+        </h1>
+
+        <p>
+            Comfortable and reliable travel solutions
+            for every journey
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- SERVICES -->
+
+<section class="services">
+
+
+    <div class="section-title">
+
+        <h2>
+            What We Offer
+        </h2>
+
+        <p>
+            Travel services designed around your comfort
+            and convenience.
+        </p>
+
+    </div>
+
+
+    <div class="service-grid">
+
+
+        <!-- 1 -->
+
+        <div class="service-card">
+
+            <div class="icon">
+                🚕
+            </div>
+
+            <h3>
+                Local Taxi Service
+            </h3>
+
+            <p>
+                Convenient local transportation for
+                city travel, meetings, shopping,
+                sightseeing and daily requirements.
+            </p>
+
+        </div>
+
+
+        <!-- 2 -->
+
+        <div class="service-card">
+
+            <div class="icon">
+                🚗
+            </div>
+
+            <h3>
+                Outstation Travel
+            </h3>
+
+            <p>
+                Comfortable vehicles for long-distance
+                journeys with family, friends or groups.
+            </p>
+
+        </div>
+
+
+        <!-- 3 -->
+
+        <div class="service-card">
+
+            <div class="icon">
+                🛕
+            </div>
+
+            <h3>
+                Pilgrimage Tours
+            </h3>
+
+            <p>
+                Convenient transportation for temple
+                visits, religious tours and spiritual
+                journeys.
+            </p>
+
+        </div>
+
+
+        <!-- 4 -->
+
+        <div class="service-card">
+
+            <div class="icon">
+                📸
+            </div>
+
+            <h3>
+                Sightseeing Tours
+            </h3>
+
+            <p>
+                Explore popular destinations and
+                attractions comfortably with our
+                travel services.
+            </p>
+
+        </div>
+
+
+        <!-- 5 -->
+
+        <div class="service-card">
+
+            <div class="icon">
+                ✈️
+            </div>
+
+            <h3>
+                Airport Transfer
+            </h3>
+
+            <p>
+                Convenient pickup and drop services
+                for airport travel and scheduled trips.
+            </p>
+
+        </div>
+
+
+        <!-- 6 -->
+
+        <div class="service-card">
+
+            <div class="icon">
+                👨‍👩‍👧‍👦
+            </div>
+
+            <h3>
+                Family Trips
+            </h3>
+
+            <p>
+                Comfortable transportation solutions
+                for family holidays, vacations and
+                special trips.
+            </p>
+
+        </div>
+
+
+        <!-- 7 -->
+
+        <div class="service-card">
+
+            <div class="icon">
+                🏨
+            </div>
+
+            <h3>
+                Hotel Transfers
+            </h3>
+
+            <p>
+                Easy transportation between hotels,
+                stations, airports and tourist
+                destinations.
+            </p>
+
+        </div>
+
+
+        <!-- 8 -->
+
+        <div class="service-card">
+
+            <div class="icon">
+                🚌
+            </div>
+
+            <h3>
+                Group Travel
+            </h3>
+
+            <p>
+                Travel arrangements for groups,
+                families and larger parties according
+                to your requirements.
+            </p>
+
+        </div>
+
+
+        <!-- 9 -->
+
+        <div class="service-card">
+
+            <div class="icon">
+                💼
+            </div>
+
+            <h3>
+                Corporate Travel
+            </h3>
+
+            <p>
+                Professional transportation support
+                for business meetings, events and
+                corporate travel.
+            </p>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- SPECIAL -->
+
+<section class="special">
+
+    <h2>
+        Travel With Confidence
+    </h2>
+
+    <p>
+        At Ram Kailash Tours & Travels, we focus on
+        comfortable vehicles, dependable service,
+        professional drivers and a smooth travel
+        experience. Our goal is to make every journey
+        simple and enjoyable.
+    </p>
+
+</section>
+
+
+<!-- CTA -->
+
+<section class="cta">
+
+    <h2>
+        Planning Your Next Trip?
+    </h2>
+
+    <p>
+        Contact Ram Kailash Tours & Travels today.
+    </p>
+
+    <a href="contact.html">
+        Book Your Journey
+    </a>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>
+        © 2026 Ram Kailash Tours & Travels.
+        All Rights Reserved.
+    </p>
+
+</footer>
+
+
+</body>
+</html>

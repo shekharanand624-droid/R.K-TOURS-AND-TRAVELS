@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | RK Tours & Travels</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f5f7fa;
+            color: #222;
+        }
+
+        header {
+            background: #111827;
+            color: white;
+            text-align: center;
+            padding: 25px 15px;
+        }
+
+        header h1 {
+            font-size: 32px;
+            margin-bottom: 8px;
+        }
+
+        header p {
+            color: #d1d5db;
+        }
+
+        .container {
+            max-width: 1050px;
+            margin: 45px auto;
+            padding: 20px;
+        }
+
+        .container h2 {
+            text-align: center;
+            font-size: 30px;
+            margin-bottom: 10px;
+            color: #111827;
+        }
+
+        .intro {
+            text-align: center;
+            color: #666;
+            margin-bottom: 35px;
+        }
+
+        /* CONTACT CARDS */
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-bottom: 50px;
+        }
+
+        .contact-card {
+            background: white;
+            padding: 30px 20px;
+            text-align: center;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+
+        .contact-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .contact-card h3 {
+            margin-bottom: 10px;
+            color: #111827;
+        }
+
+        .contact-card p {
+            color: #555;
+            line-height: 1.6;
+        }
+
+        .contact-card a {
+            text-decoration: none;
+            font-weight: bold;
+            word-break: break-word;
+        }
+
+        .phone-link {
+            color: #2563eb;
+        }
+
+        .whatsapp-link {
+            color: #16a34a;
+        }
+
+        .email-link {
+            color: #2563eb;
+        }
+
+        .whatsapp-btn,
+        .email-btn {
+            display: inline-block;
+            margin-top: 15px;
+            color: white !important;
+            padding: 12px 20px;
+            border-radius: 8px;
+        }
+
+        .whatsapp-btn {
+            background: #25D366;
+        }
+
+        .email-btn {
+            background: #2563eb;
+        }
+
+        /* INQUIRY SECTION */
+
+        .inquiry-section {
+            background: white;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+            margin-top: 20px;
+        }
+
+        .inquiry-section h2 {
+            text-align: center;
+            color: #111827;
+            margin-bottom: 10px;
+        }
+
+        .inquiry-section .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form-group.full {
+            grid-column: 1 / -1;
+        }
+
+        label {
+            font-weight: bold;
+            margin-bottom: 8px;
+            color: #333;
+        }
+
+        input,
+        select,
+        textarea {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 15px;
+            outline: none;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            border-color: #2563eb;
+        }
+
+        textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        .submit-btn {
+            width: 100%;
+            margin-top: 25px;
+            padding: 15px;
+            border: none;
+            border-radius: 8px;
+            background: #111827;
+            color: white;
+            font-size: 17px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .submit-btn:hover {
+            background: #2563eb;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #111827;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+
+        footer p {
+            color: #d1d5db;
+        }
+
+        /* MOBILE */
+
+        @media (max-width: 768px) {
+
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .form-group.full {
+                grid-column: auto;
+            }
+
+            .inquiry-section {
+                padding: 25px 18px;
+            }
+
+            header h1 {
+                font-size: 26px;
+            }
+
+            .container h2 {
+                font-size: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+        <h1>RK Tours & Travels</h1>
+        <p>Your Trusted Travel Partner in Varanasi</p>
+    </header>
+
+
+    <!-- CONTACT -->
+
+    <section class="container">
+
+        <h2>Contact Us</h2>
+
+        <p class="intro">
+            Have any questions or want to book a tour?
+            Get in touch with RK Tours & Travels today.
+        </p>
+
+
+        <div class="contact-grid">
+
+            <!-- PHONE -->
+
+            <div class="contact-card">
+
+                <div class="icon">📞</div>
+
+                <h3>Contact Number</h3>
+
+                <p>
+                    <a class="phone-link" href="tel:8756023774">
+                        8756023774
+                    </a>
+                </p>
+
+                <p>
+                    Call us for tour and travel enquiries.
+                </p>
+
+            </div>
+
+
+            <!-- WHATSAPP -->
+
+            <div class="contact-card">
+
+                <div class="icon">💬</div>
+
+                <h3>WhatsApp</h3>
+
+                <p>
+                    <a
+                        class="whatsapp-link"
+                        href="https://wa.me/918756023774"
+                        target="_blank">
+                        8756023774
+                    </a>
+                </p>
+
+                <a
+                    class="whatsapp-btn"
+                    href="https://wa.me/918756023774?text=Hello%20RK%20Tours%20%26%20Travels,%20I%20want%20to%20know%20more%20about%20your%20tour%20packages."
+                    target="_blank">
+                    Chat on WhatsApp
+                </a>
+
+            </div>
+
+
+            <!-- EMAIL -->
+
+            <div class="contact-card">
+
+                <div class="icon">📧</div>
+
+                <h3>Email</h3>
+
+                <p>
+                    <a
+                        class="email-link"
+                        href="mailto:Varanasitoursanddriver@gmail.com">
+                        Varanasitoursanddriver@gmail.com
+                    </a>
+                </p>
+
+                <a
+                    class="email-btn"
+                    href="mailto:Varanasitoursanddriver@gmail.com">
+                    Send Email
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- TOUR INQUIRY -->
+
+        <div class="inquiry-section">
+
+            <h2>Tour Inquiry</h2>
+
+            <p class="subtitle">
+                Plan your perfect Varanasi trip with RK Tours & Travels
+            </p>
+
+
+            <form>
+
+                <div class="form-grid">
+
+                    <!-- NAME -->
+
+                    <div class="form-group">
+
+                        <label for="name">
+                            Full Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Enter your name"
+                            required>
+
+                    </div>
+
+
+                    <!-- PHONE -->
+
+                    <div class="form-group">
+
+                        <label for="phone">
+                            Contact Number
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="Enter your phone number"
+                            required>
+
+                    </div>
+
+
+                    <!-- TOUR PACKAGE -->
+
+                    <div class="form-group">
+
+                        <label for="package">
+                            Select Tour Package
+                        </label>
+
+                        <select id="package" name="package">
+
+                            <option value="">
+                                Select a package
+                            </option>
+
+                            <option value="3 Nights 2 Days">
+                                3 Nights / 2 Days
+                            </option>
+
+                            <option value="4 Nights 3 Days">
+                                4 Nights / 3 Days
+                            </option>
+
+                            <option value="5 Nights 4 Days">
+                                5 Nights / 4 Days
+                            </option>
+
+                            <option value="Custom Tour">
+                                Custom Tour Package
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- TRAVEL DATE -->
+
+                    <div class="form-group">
+
+                        <label for="date">
+                            Travel Date
+                        </label>
+
+                        <input
+                            type="date"
+                            id="date"
+                            name="date">
+
+                    </div>
+
+
+                    <!-- NUMBER OF PEOPLE -->
+
+                    <div class="form-group">
+
+                        <label for="people">
+                            Number of Travellers
+                        </label>
+
+                        <input
+                            type="number"
+                            id="people"
+                            name="people"
+                            min="1"
+                            placeholder="e.g. 4">
+
+                    </div>
+
+
+                    <!-- DESTINATION -->
+
+                    <div class="form-group">
+
+                        <label for="destination">
+                            Destination
+                        </label>
+
+                        <input
+                            type="text"
+                            id="destination"
+                            name="destination"
+                            placeholder="e.g. Varanasi, Ayodhya">
+
+                    </div>
+
+
+                    <!-- MESSAGE -->
+
+                    <div class="form-group full">
+
+                        <label for="message">
+                            Your Requirements
+                        </label>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            placeholder="Tell us about your tour requirements..."></textarea>
+
+                    </div>
+
+                </div>
+
+
+                <button
+                    type="submit"
+                    class="submit-btn">
+
+                    Submit Tour Inquiry
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 RK Tours & Travels. All Rights Reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>

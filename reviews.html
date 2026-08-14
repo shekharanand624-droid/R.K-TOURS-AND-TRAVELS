@@ -1,0 +1,1420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reviews | Ram Kailash Tours & Travels</title>
+
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+
+        body {
+            background: #f5f7fa;
+            color: #222;
+        }
+
+
+        /* ================= NAVBAR ================= */
+
+        nav {
+            background: #101827;
+
+            padding: 18px 7%;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            position: sticky;
+            top: 0;
+
+            z-index: 1000;
+        }
+
+
+        .logo {
+            color: #fbbf24;
+
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+
+        nav ul {
+            display: flex;
+
+            list-style: none;
+
+            gap: 24px;
+        }
+
+
+        nav ul li a {
+            color: white;
+
+            text-decoration: none;
+
+            font-size: 15px;
+
+            transition: 0.3s;
+        }
+
+
+        nav ul li a:hover {
+            color: #fbbf24;
+        }
+
+
+        /* ================= HERO ================= */
+
+        .hero {
+
+            min-height: 390px;
+
+            background:
+            linear-gradient(
+                rgba(0,0,0,0.65),
+                rgba(0,0,0,0.65)
+            ),
+            url("https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1600&q=80");
+
+            background-size: cover;
+
+            background-position: center;
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            text-align: center;
+
+            color: white;
+
+            padding: 30px;
+        }
+
+
+        .hero-content {
+            max-width: 850px;
+        }
+
+
+        .hero h1 {
+            font-size: 52px;
+
+            margin-bottom: 18px;
+        }
+
+
+        .hero p {
+            font-size: 19px;
+
+            line-height: 1.6;
+        }
+
+
+        /* ================= RATING ================= */
+
+        .rating-box {
+
+            width: 90%;
+
+            max-width: 900px;
+
+            margin: -55px auto 60px;
+
+            background: white;
+
+            padding: 35px;
+
+            border-radius: 20px;
+
+            box-shadow:
+            0 12px 35px rgba(0,0,0,0.12);
+
+            display: flex;
+
+            justify-content: space-around;
+
+            align-items: center;
+
+            text-align: center;
+
+            position: relative;
+        }
+
+
+        .rating-number {
+
+            font-size: 58px;
+
+            font-weight: bold;
+
+            color: #111827;
+        }
+
+
+        .rating-stars {
+
+            color: #f59e0b;
+
+            font-size: 28px;
+
+            letter-spacing: 3px;
+        }
+
+
+        .rating-box h2 {
+
+            margin-bottom: 8px;
+        }
+
+
+        .rating-box p {
+
+            color: #666;
+        }
+
+
+        /* ================= SECTION ================= */
+
+        .reviews-section {
+
+            padding: 30px 7% 80px;
+        }
+
+
+        .section-title {
+
+            text-align: center;
+
+            margin-bottom: 50px;
+        }
+
+
+        .section-title h2 {
+
+            font-size: 38px;
+
+            color: #111827;
+
+            margin-bottom: 12px;
+        }
+
+
+        .section-title p {
+
+            color: #666;
+
+            font-size: 17px;
+        }
+
+
+        /* ================= REVIEW GRID ================= */
+
+        .reviews-grid {
+
+            display: grid;
+
+            grid-template-columns:
+            repeat(3, 1fr);
+
+            gap: 28px;
+        }
+
+
+        .review-card {
+
+            background: white;
+
+            padding: 30px;
+
+            border-radius: 18px;
+
+            box-shadow:
+            0 5px 22px rgba(0,0,0,0.07);
+
+            transition: 0.3s;
+        }
+
+
+        .review-card:hover {
+
+            transform: translateY(-8px);
+
+            box-shadow:
+            0 15px 35px rgba(0,0,0,0.12);
+        }
+
+
+        .stars {
+
+            color: #f59e0b;
+
+            font-size: 21px;
+
+            margin-bottom: 16px;
+        }
+
+
+        .review-card p {
+
+            color: #555;
+
+            font-size: 15px;
+
+            line-height: 1.8;
+
+            margin-bottom: 25px;
+        }
+
+
+        .customer {
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 13px;
+
+            padding-top: 18px;
+
+            border-top:
+            1px solid #eeeeee;
+        }
+
+
+        .avatar {
+
+            width: 50px;
+
+            height: 50px;
+
+            border-radius: 50%;
+
+            background: #111827;
+
+            color: #fbbf24;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            font-weight: bold;
+
+            font-size: 20px;
+        }
+
+
+        .customer h3 {
+
+            font-size: 16px;
+
+            margin-bottom: 4px;
+        }
+
+
+        .customer span {
+
+            font-size: 13px;
+
+            color: #777;
+        }
+
+
+        /* ================= INTERNATIONAL ================= */
+
+        .international {
+
+            background: #edf1f6;
+
+            padding: 85px 7%;
+        }
+
+
+        .international-title {
+
+            text-align: center;
+
+            margin-bottom: 50px;
+        }
+
+
+        .international-title h2 {
+
+            font-size: 40px;
+
+            color: #111827;
+
+            margin-bottom: 12px;
+        }
+
+
+        .international-title p {
+
+            color: #666;
+
+            font-size: 17px;
+        }
+
+
+        .international-grid {
+
+            display: grid;
+
+            grid-template-columns:
+            repeat(3, 1fr);
+
+            gap: 28px;
+        }
+
+
+        .international-card {
+
+            background: white;
+
+            padding: 30px;
+
+            border-radius: 18px;
+
+            box-shadow:
+            0 6px 22px rgba(0,0,0,0.07);
+
+            transition: 0.3s;
+        }
+
+
+        .international-card:hover {
+
+            transform: translateY(-8px);
+        }
+
+
+        .country {
+
+            display: inline-block;
+
+            background: #111827;
+
+            color: white;
+
+            padding: 7px 13px;
+
+            border-radius: 20px;
+
+            font-size: 13px;
+
+            margin-bottom: 18px;
+        }
+
+
+        .international-card h3 {
+
+            font-size: 19px;
+
+            margin-bottom: 14px;
+        }
+
+
+        .international-card p {
+
+            color: #555;
+
+            line-height: 1.8;
+
+            font-size: 15px;
+        }
+
+
+        .foreign-stars {
+
+            color: #f59e0b;
+
+            margin-bottom: 15px;
+
+            font-size: 20px;
+        }
+
+
+        /* ================= CTA ================= */
+
+        .cta {
+
+            background: #101827;
+
+            color: white;
+
+            text-align: center;
+
+            padding: 75px 20px;
+        }
+
+
+        .cta h2 {
+
+            font-size: 36px;
+
+            margin-bottom: 15px;
+        }
+
+
+        .cta p {
+
+            color: #cccccc;
+
+            margin-bottom: 28px;
+
+            font-size: 17px;
+        }
+
+
+        .cta a {
+
+            display: inline-block;
+
+            background: #fbbf24;
+
+            color: #111827;
+
+            padding: 15px 32px;
+
+            border-radius: 8px;
+
+            text-decoration: none;
+
+            font-weight: bold;
+
+            transition: 0.3s;
+        }
+
+
+        .cta a:hover {
+
+            background: white;
+        }
+
+
+        /* ================= FOOTER ================= */
+
+        footer {
+
+            background: #080d18;
+
+            color: white;
+
+            text-align: center;
+
+            padding: 28px;
+        }
+
+
+        footer p {
+
+            color: #aaa;
+
+            font-size: 14px;
+        }
+
+
+        /* ================= MOBILE ================= */
+
+        @media(max-width: 900px) {
+
+            .reviews-grid,
+            .international-grid {
+
+                grid-template-columns:
+                repeat(2, 1fr);
+            }
+
+        }
+
+
+        @media(max-width: 650px) {
+
+            nav {
+
+                flex-direction: column;
+
+                gap: 15px;
+            }
+
+
+            nav ul {
+
+                flex-wrap: wrap;
+
+                justify-content: center;
+
+                gap: 12px;
+            }
+
+
+            .hero {
+
+                min-height: 320px;
+            }
+
+
+            .hero h1 {
+
+                font-size: 35px;
+            }
+
+
+            .hero p {
+
+                font-size: 16px;
+            }
+
+
+            .rating-box {
+
+                flex-direction: column;
+
+                gap: 25px;
+            }
+
+
+            .reviews-grid,
+            .international-grid {
+
+                grid-template-columns: 1fr;
+            }
+
+
+            .section-title h2,
+            .international-title h2 {
+
+                font-size: 30px;
+            }
+
+
+            .cta h2 {
+
+                font-size: 29px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- ================= NAVBAR ================= -->
+
+<nav>
+
+    <div class="logo">
+        Ram Kailash Tours & Travels
+    </div>
+
+
+    <ul>
+
+        <li>
+            <a href="index.html">
+                Home
+            </a>
+        </li>
+
+
+        <li>
+            <a href="about.html">
+                About
+            </a>
+        </li>
+
+
+        <li>
+            <a href="services.html">
+                Services
+            </a>
+        </li>
+
+
+        <li>
+            <a href="contact.html">
+                Contact
+            </a>
+        </li>
+
+
+        <li>
+            <a href="reviews.html">
+                Reviews
+            </a>
+        </li>
+
+    </ul>
+
+</nav>
+
+
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <h1>
+            What Our Travellers Say
+        </h1>
+
+
+        <p>
+
+            Discover travel experiences from
+            our valued customers and
+            international travellers.
+
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= RATING ================= -->
+
+<div class="rating-box">
+
+
+    <div>
+
+        <div class="rating-number">
+            5.0
+        </div>
+
+
+        <div class="rating-stars">
+            ★★★★★
+        </div>
+
+
+        <p>
+            Customer Experience
+        </p>
+
+    </div>
+
+
+    <div>
+
+        <h2>
+            Trusted Travel Service
+        </h2>
+
+
+        <p>
+            Comfortable • Reliable • Professional
+        </p>
+
+    </div>
+
+
+</div>
+
+
+
+<!-- ================= INDIAN REVIEWS ================= -->
+
+<section class="reviews-section">
+
+
+    <div class="section-title">
+
+        <h2>
+            Our Customer Experiences
+        </h2>
+
+
+        <p>
+            Feedback from travellers who experienced
+            our services.
+        </p>
+
+    </div>
+
+
+
+    <div class="reviews-grid">
+
+
+        <!-- 1 -->
+
+        <div class="review-card">
+
+            <div class="stars">
+                ★★★★★
+            </div>
+
+
+            <p>
+
+                "Ram Kailash provided excellent service
+                during our family trip. The vehicle was
+                clean, comfortable and the driver was
+                very polite. Everything was managed
+                smoothly from start to finish."
+
+            </p>
+
+
+            <div class="customer">
+
+                <div class="avatar">
+                    A
+                </div>
+
+
+                <div>
+
+                    <h3>
+                        Amit Sharma
+                    </h3>
+
+                    <span>
+                        New Delhi, India
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- 2 -->
+
+        <div class="review-card">
+
+            <div class="stars">
+                ★★★★★
+            </div>
+
+
+            <p>
+
+                "Ram Kailash made our journey
+                comfortable and completely
+                hassle-free. The booking process
+                was simple and the driver was
+                punctual and professional."
+
+            </p>
+
+
+            <div class="customer">
+
+                <div class="avatar">
+                    P
+                </div>
+
+
+                <div>
+
+                    <h3>
+                        Priya Singh
+                    </h3>
+
+                    <span>
+                        Varanasi, India
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- 3 -->
+
+        <div class="review-card">
+
+            <div class="stars">
+                ★★★★★
+            </div>
+
+
+            <p>
+
+                "I really appreciated the service
+                provided by Ram Kailash. The vehicle
+                was well maintained and the driver
+                was extremely cooperative throughout
+                our trip."
+
+            </p>
+
+
+            <div class="customer">
+
+                <div class="avatar">
+                    R
+                </div>
+
+
+                <div>
+
+                    <h3>
+                        Rahul Verma
+                    </h3>
+
+                    <span>
+                        Lucknow, India
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- 4 -->
+
+        <div class="review-card">
+
+            <div class="stars">
+                ★★★★★
+            </div>
+
+
+            <p>
+
+                "Ram Kailash offered a very reliable
+                travel experience. Our vehicle arrived
+                on time and everything was organised
+                professionally. Highly recommended."
+
+            </p>
+
+
+            <div class="customer">
+
+                <div class="avatar">
+                    N
+                </div>
+
+
+                <div>
+
+                    <h3>
+                        Neha Gupta
+                    </h3>
+
+                    <span>
+                        Prayagraj, India
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- 5 -->
+
+        <div class="review-card">
+
+            <div class="stars">
+                ★★★★★
+            </div>
+
+
+            <p>
+
+                "The service from Ram Kailash was
+                excellent. The journey was comfortable,
+                the driver was friendly and the entire
+                trip was very enjoyable."
+
+            </p>
+
+
+            <div class="customer">
+
+                <div class="avatar">
+                    V
+                </div>
+
+
+                <div>
+
+                    <h3>
+                        Vikas Mishra
+                    </h3>
+
+                    <span>
+                        Ayodhya, India
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- 6 -->
+
+        <div class="review-card">
+
+            <div class="stars">
+                ★★★★★
+            </div>
+
+
+            <p>
+
+                "Ram Kailash provided great customer
+                service. They understood our travel
+                requirements and arranged everything
+                perfectly. We enjoyed our journey."
+
+            </p>
+
+
+            <div class="customer">
+
+                <div class="avatar">
+                    S
+                </div>
+
+
+                <div>
+
+                    <h3>
+                        Saurabh Kumar
+                    </h3>
+
+                    <span>
+                        Kanpur, India
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- ================================================= -->
+<!-- ============== INTERNATIONAL REVIEWS =========== -->
+<!-- ================================================= -->
+
+<section class="international">
+
+
+    <div class="international-title">
+
+        <h2>
+            International Traveller Reviews
+        </h2>
+
+
+        <p>
+            Sample international traveller testimonials
+            for website demonstration.
+        </p>
+
+    </div>
+
+
+
+    <div class="international-grid">
+
+
+        <!-- USA -->
+
+        <div class="international-card">
+
+            <span class="country">
+                🇺🇸 United States
+            </span>
+
+
+            <div class="foreign-stars">
+                ★★★★★
+            </div>
+
+
+            <h3>
+                Michael Anderson
+            </h3>
+
+
+            <p>
+
+                "Ram Kailash provided a wonderful
+                travel experience during our visit
+                to India. The driver was extremely
+                helpful and professional. Ram Kailash
+                made travelling around Varanasi easy,
+                comfortable and enjoyable. We would
+                definitely recommend this service."
+
+            </p>
+
+        </div>
+
+
+
+        <!-- UK -->
+
+        <div class="international-card">
+
+            <span class="country">
+                🇬🇧 United Kingdom
+            </span>
+
+
+            <div class="foreign-stars">
+                ★★★★★
+            </div>
+
+
+            <h3>
+                James Wilson
+            </h3>
+
+
+            <p>
+
+                "Our experience with Ram Kailash
+                was excellent. The vehicle was clean
+                and comfortable and the driver was
+                always punctual. Ram Kailash also
+                helped us understand the local
+                places and routes. Great service."
+
+            </p>
+
+        </div>
+
+
+
+        <!-- FRANCE -->
+
+        <div class="international-card">
+
+            <span class="country">
+                🇫🇷 France
+            </span>
+
+
+            <div class="foreign-stars">
+                ★★★★★
+            </div>
+
+
+            <h3>
+                Lucas Martin
+            </h3>
+
+
+            <p>
+
+                "Ram Kailash gave us a very pleasant
+                experience in India. The driver was
+                friendly and respectful and helped
+                us throughout the journey. The car
+                was comfortable and the service was
+                very professional."
+
+            </p>
+
+        </div>
+
+
+
+        <!-- GERMANY -->
+
+        <div class="international-card">
+
+            <span class="country">
+                🇩🇪 Germany
+            </span>
+
+
+            <div class="foreign-stars">
+                ★★★★★
+            </div>
+
+
+            <h3>
+                Anna Schneider
+            </h3>
+
+
+            <p>
+
+                "We were very happy with Ram Kailash
+                Tours & Travels. The service was
+                organised, reliable and comfortable.
+                Ram Kailash made our trip much easier
+                and we felt safe throughout our
+                journey."
+
+            </p>
+
+        </div>
+
+
+
+        <!-- AUSTRALIA -->
+
+        <div class="international-card">
+
+            <span class="country">
+                🇦🇺 Australia
+            </span>
+
+
+            <div class="foreign-stars">
+                ★★★★★
+            </div>
+
+
+            <h3>
+                Daniel Brown
+            </h3>
+
+
+            <p>
+
+                "Ram Kailash was very helpful during
+                our India trip. The driver was polite,
+                knowledgeable and professional. The
+                vehicle was comfortable and the whole
+                experience was smooth. We really
+                enjoyed travelling with Ram Kailash."
+
+            </p>
+
+        </div>
+
+
+
+        <!-- CANADA -->
+
+        <div class="international-card">
+
+            <span class="country">
+                🇨🇦 Canada
+            </span>
+
+
+            <div class="foreign-stars">
+                ★★★★★
+            </div>
+
+
+            <h3>
+                Emma Johnson
+            </h3>
+
+
+            <p>
+
+                "Our journey with Ram Kailash was
+                fantastic. The service was friendly
+                and reliable and the driver helped
+                us whenever we needed assistance.
+                Ram Kailash provided a comfortable
+                and memorable travel experience."
+
+            </p>
+
+        </div>
+
+
+
+        <!-- JAPAN -->
+
+        <div class="international-card">
+
+            <span class="country">
+                🇯🇵 Japan
+            </span>
+
+
+            <div class="foreign-stars">
+                ★★★★★
+            </div>
+
+
+            <h3>
+                Kenji Nakamura
+            </h3>
+
+
+            <p>
+
+                "Ram Kailash provided excellent
+                transportation during our visit to
+                India. The driver was respectful,
+                punctual and helpful. The vehicle
+                was comfortable and the journey
+                was very pleasant."
+
+            </p>
+
+        </div>
+
+
+
+        <!-- SPAIN -->
+
+        <div class="international-card">
+
+            <span class="country">
+                🇪🇸 Spain
+            </span>
+
+
+            <div class="foreign-stars">
+                ★★★★★
+            </div>
+
+
+            <h3>
+                Sofia Garcia
+            </h3>
+
+
+            <p>
+
+                "We had a fantastic experience with
+                Ram Kailash. Everything was arranged
+                very well and the driver was friendly
+                and professional. Ram Kailash helped
+                make our India trip much more
+                enjoyable."
+
+            </p>
+
+        </div>
+
+
+
+        <!-- ITALY -->
+
+        <div class="international-card">
+
+            <span class="country">
+                🇮🇹 Italy
+            </span>
+
+
+            <div class="foreign-stars">
+                ★★★★★
+            </div>
+
+
+            <h3>
+                Marco Rossi
+            </h3>
+
+
+            <p>
+
+                "Ram Kailash provided a comfortable
+                and reliable travel service. The
+                driver was always on time and very
+                helpful. We enjoyed our trip and
+                appreciated the professional service
+                provided by Ram Kailash."
+
+            </p>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= CTA ================= -->
+
+<section class="cta">
+
+
+    <h2>
+        Plan Your Journey With Ram Kailash
+    </h2>
+
+
+    <p>
+
+        Comfortable journeys.
+        Reliable service.
+        Memorable experiences.
+
+    </p>
+
+
+    <a href="contact.html">
+
+        Book Your Trip
+
+    </a>
+
+
+</section>
+
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <p>
+
+        © 2026 Ram Kailash Tours & Travels.
+        All Rights Reserved.
+
+    </p>
+
+</footer>
+
+
+</body>
+</html>
