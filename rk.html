@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tour Packages | RK Tours & Travels</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f7f7f7;
+            color: #222;
+        }
+
+        header {
+            background: #111827;
+            padding: 18px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 22px;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #f59e0b;
+        }
+
+        .hero {
+            min-height: 330px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 50px 20px;
+
+            background:
+                linear-gradient(rgba(0,0,0,.58), rgba(0,0,0,.58)),
+                url("https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=1600&q=85")
+                center/cover;
+        }
+
+        .hero h1 {
+            color: white;
+            font-size: 48px;
+            margin-bottom: 12px;
+        }
+
+        .hero p {
+            color: white;
+            font-size: 18px;
+        }
+
+        .packages {
+            padding: 60px 7%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .section-title h2 {
+            font-size: 34px;
+            color: #111827;
+            margin-bottom: 10px;
+        }
+
+        .section-title p {
+            color: #666;
+            font-size: 16px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0,0,0,.10);
+            transition: .3s;
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 15px 35px rgba(0,0,0,.16);
+        }
+
+        .card img {
+            width: 100%;
+            height: 225px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .content {
+            padding: 22px;
+        }
+
+        .content h3 {
+            font-size: 24px;
+            color: #111827;
+            margin-bottom: 12px;
+        }
+
+        .duration {
+            display: inline-block;
+            background: #f3f4f6;
+            color: #374151;
+            padding: 7px 12px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: bold;
+            margin-bottom: 12px;
+        }
+
+        .price {
+            font-size: 21px;
+            font-weight: bold;
+            color: #d97706;
+            margin-bottom: 12px;
+        }
+
+        .content p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 18px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #f59e0b;
+            color: #111827;
+            text-decoration: none;
+            padding: 11px 18px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: .2s;
+        }
+
+        .btn:hover {
+            background: #d97706;
+            color: white;
+        }
+
+        .note {
+            text-align: center;
+            margin-top: 45px;
+            color: #666;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        footer {
+            background: #111827;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 900px) {
+            .grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .hero h1 {
+                font-size: 38px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                text-align: center;
+            }
+
+            nav a {
+                margin: 0 6px;
+                font-size: 13px;
+            }
+
+            .grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .packages {
+                padding: 40px 5%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        RK Tours & Travels
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="packages.html">Packages</a>
+        <a href="service.html">Services</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+</header>
+
+
+<section class="hero">
+
+    <div>
+        <h1>Our Tour Packages</h1>
+
+        <p>
+            Explore India & Nepal with RK Tours & Travels
+        </p>
+    </div>
+
+</section>
+
+
+<section class="packages">
+
+    <div class="section-title">
+
+        <h2>
+            Popular Tour Packages
+        </h2>
+
+        <p>
+            Comfortable travel, reliable service and memorable journeys.
+        </p>
+
+    </div>
+
+
+    <div class="grid">
+
+
+        <!-- 1. VARANASI -->
+
+        <div class="card">
+
+            <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Aerial%20View%20Ganga%20River%20Banks%2C%20Varanasi%20India%202012.jpg"
+                alt="Varanasi Ganga Ghats and Riverside Houses"
+            >
+
+            <div class="content">
+
+                <h3>Varanasi</h3>
+
+                <div class="duration">
+                    🌙 2 Nights / 3 Days
+                </div>
+
+                <div class="price">
+                    Starting From ₹8,999
+                </div>
+
+                <p>
+                    Experience the spiritual beauty of Varanasi,
+                    Ganga Ghats, Ganga Aarti, temples and historic
+                    riverside surroundings.
+                </p>
+
+                <a class="btn" href="contact.html">
+                    Enquire Now
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- 2. AYODHYA -->
+
+        <div class="card">
+
+            <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Ram%20Mandir%2C%20Ayodhya.png"
+                alt="New Ram Mandir Ayodhya"
+            >
+
+            <div class="content">
+
+                <h3>Ayodhya</h3>
+
+                <div class="duration">
+                    🌙 1 Night / 2 Days
+                </div>
+
+                <div class="price">
+                    Starting From ₹6,999
+                </div>
+
+                <p>
+                    Visit the magnificent Ram Mandir,
+                    Saryu River, Hanuman Garhi and other
+                    sacred attractions of Ayodhya.
+                </p>
+
+                <a class="btn" href="contact.html">
+                    Enquire Now
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- 3. PRAYAGRAJ -->
+
+        <div class="card">
+
+            <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Kumbh%20Mela%2C%20India%20%2846362908065%29.jpg"
+                alt="Kumbh Mela Prayagraj"
+            >
+
+            <div class="content">
+
+                <h3>Prayagraj</h3>
+
+                <div class="duration">
+                    🌙 1 Night / 2 Days
+                </div>
+
+                <div class="price">
+                    Starting From ₹6,999
+                </div>
+
+                <p>
+                    Explore Triveni Sangam and the spiritual
+                    heritage of Prayagraj with its famous
+                    Kumbh Mela traditions.
+                </p>
+
+                <a class="btn" href="contact.html">
+                    Enquire Now
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- 4. BODHGAYA -->
+
+        <div class="card">
+
+            <!-- MAHABODHI TEMPLE IMAGE -->
+
+            <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Mahabodhi%20Temple%2C%20Bodh%20Gaya%2C%20Bihar%2C%20India.jpg"
+                alt="Mahabodhi Temple Bodh Gaya"
+            >
+
+            <div class="content">
+
+                <h3>Bodhgaya</h3>
+
+                <div class="duration">
+                    🌙 1 Night / 2 Days
+                </div>
+
+                <div class="price">
+                    Starting From ₹7,499
+                </div>
+
+                <p>
+                    Visit the iconic Mahabodhi Temple and
+                    experience the peaceful Buddhist heritage
+                    of Bodhgaya.
+                </p>
+
+                <a class="btn" href="contact.html">
+                    Enquire Now
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- 5. KEDARNATH -->
+
+        <div class="card">
+
+            <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Kedarnath%20mandir.jpg"
+                alt="Kedarnath Temple"
+            >
+
+            <div class="content">
+
+                <h3>Kedarnath</h3>
+
+                <div class="duration">
+                    🌙 4 Nights / 5 Days
+                </div>
+
+                <div class="price">
+                    Starting From ₹18,999
+                </div>
+
+                <p>
+                    Embark on a memorable spiritual journey
+                    to Kedarnath Temple surrounded by the
+                    majestic Himalayan mountains.
+                </p>
+
+                <a class="btn" href="contact.html">
+                    Enquire Now
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- 6. AGRA -->
+
+        <div class="card">
+
+            <img
+                src="https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=1000&q=85"
+                alt="Taj Mahal Agra"
+            >
+
+            <div class="content">
+
+                <h3>Agra</h3>
+
+                <div class="duration">
+                    🌙 1 Night / 2 Days
+                </div>
+
+                <div class="price">
+                    Starting From ₹7,999
+                </div>
+
+                <p>
+                    Visit the magnificent Taj Mahal,
+                    Agra Fort and explore the rich Mughal
+                    heritage of Agra.
+                </p>
+
+                <a class="btn" href="contact.html">
+                    Enquire Now
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- 7. GOA -->
+
+        <div class="card">
+
+            <img
+                src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=1000&q=85"
+                alt="Goa Beach"
+            >
+
+            <div class="content">
+
+                <h3>Goa</h3>
+
+                <div class="duration">
+                    🌙 3 Nights / 4 Days
+                </div>
+
+                <div class="price">
+                    Starting From ₹14,999
+                </div>
+
+                <p>
+                    Relax on beautiful beaches and explore
+                    Goa's culture, nature, attractions and
+                    coastal beauty.
+                </p>
+
+                <a class="btn" href="contact.html">
+                    Enquire Now
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- 8. JAIPUR -->
+
+        <div class="card">
+
+            <img
+                src="https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=1000&q=85"
+                alt="Hawa Mahal Jaipur"
+            >
+
+            <div class="content">
+
+                <h3>Jaipur</h3>
+
+                <div class="duration">
+                    🌙 2 Nights / 3 Days
+                </div>
+
+                <div class="price">
+                    Starting From ₹11,999
+                </div>
+
+                <p>
+                    Explore the Pink City, Hawa Mahal,
+                    magnificent forts, palaces and royal
+                    Rajasthani heritage.
+                </p>
+
+                <a class="btn" href="contact.html">
+                    Enquire Now
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- 9. MANALI -->
+
+        <div class="card">
+
+            <img
+                src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1000&q=85"
+                alt="Manali Mountains"
+            >
+
+            <div class="content">
+
+                <h3>Manali</h3>
+
+                <div class="duration">
+                    🌙 3 Nights / 4 Days
+                </div>
+
+                <div class="price">
+                    Starting From ₹14,999
+                </div>
+
+                <p>
+                    Enjoy breathtaking mountains, valleys,
+                    adventure activities and beautiful
+                    Himalayan scenery.
+                </p>
+
+                <a class="btn" href="contact.html">
+                    Enquire Now
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- 10. NEPAL -->
+
+        <div class="card">
+
+            <img
+                src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1000&q=85"
+                alt="Nepal Himalayas"
+            >
+
+            <div class="content">
+
+                <h3>Nepal</h3>
+
+                <div class="duration">
+                    🌙 4 Nights / 5 Days
+                </div>
+
+                <div class="price">
+                    Starting From ₹19,999
+                </div>
+
+                <p>
+                    Explore Nepal's Himalayan landscapes,
+                    temples, culture and unforgettable
+                    travel experiences.
+                </p>
+
+                <a class="btn" href="contact.html">
+                    Enquire Now
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="note">
+
+        <p>
+            * Package prices are indicative starting prices for 2026.
+            Final pricing may vary depending on travel dates,
+            hotel category, vehicle type, group size and selected services.
+        </p>
+
+    </div>
+
+</section>
+
+
+<footer>
+
+    <p>
+        © 2026 RK Tours & Travels. All Rights Reserved.
+    </p>
+
+</footer>
+
+
+</body>
+</html>
